@@ -25,11 +25,4 @@
 .days i{flex:1;background:#0B0F14;border-radius:5cqw}
 .days .off{background:none;border:max(2px,.7cqw) dashed #0B0F14}
 .p .up{inset:0 9cqw 0 auto;writing-mode:vertical-rl;transform:rotate(180deg);font-size:38cqw;line-height:.9;text-align:left;padding-top:7cqw;width:max-content}
-.p .blur{z-index:-1}
-.lilac .sub{max-width:28cqw}
-.glow{position:absolute;inset:0;background:radial-gradient(circle at 50% 66%,#3FC9B8 0,transparent 44%),radial-gradient(circle at 50% 40%,#8e2f83 0,transparent 66%)}
-.sw .say{left:5.5cqw;right:auto;top:27cqw;padding:5cqw 6cqw 7cqw;border-radius:11cqw 11cqw 11cqw 1.5cqw;background:#C7B5F7;color:#141116;font-size:17cqw;line-height:1}
-.sw .you,.sw em{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;letter-spacing:-.03em}
-.sw .you{left:auto;right:5.5cqw;top:64cqw;padding:3cqw 7cqw 6cqw;border-radius:11cqw 11cqw 1.5cqw 11cqw;background:#F233C6;font-size:22cqw}
-.grape .foot{font-size:21cqw;line-height:.86}
 .pink svg{position:absolute;inset:0;margin:auto;width:76cqw}

@@ -12,7 +12,7 @@ const PAGES = {
   plateiq: ['PlateIQ, by Asterisk Collective', 'Brand, app and website design for PlateIQ, a calorie and macro tracker for iPhone.'],
   barbelliq: ['BarbellIQ, by Asterisk Collective', 'Brand, app and website design for BarbellIQ, a strength training tracker for iPhone and Apple Watch.'],
   halfsun: ['Halfsun, by Asterisk Collective', 'Brand, app and website design for Halfsun, an iPhone app of small daily quests.'],
-  swung: ['Swung, by Asterisk Collective', 'Brand and design system for Swung, a dating website and app.'],
+  swung: ['Swung, by Asterisk Collective', 'Brand, website and app design for Swung, a dating website and app.'],
 };
 const preview = process.argv.includes('--preview');
 const out = preview ? 'preview' : 'docs';

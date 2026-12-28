@@ -106,7 +106,7 @@ a:hover{text-decoration-thickness:2px}
 .coal{background:#111112;color:#ededed}
 .orange{--iq:#000;background:#ff8a2f;color:#000}.chalk{background:#f1edec;color:#0b0b0c}
 .cream{background:#F4EEDD;color:#0B0F14}.red{background:#F04A3B;color:#0B0F14}
-.late{background:#140a1a}.grape{background:#8E3FEA;color:#fff}.pink{background:#F233C6}.pale{background:#F7D9F0}
+.late{background:#141116}.grape{background:#8E3FEA;color:#fff}.pink{background:#F233C6}.pale{background:#F7D9F0}
 .phone{display:block;padding:2.6%;border-radius:13.5%/6.4%;background:#000;box-shadow:0 0 0 1px #3a3a3f}
 .phone img{width:100%;border-radius:11.5%/5.4%}
 
@@ -173,8 +173,8 @@ a.stage:hover .tab{text-decoration:underline}
 .face .big{font-family:inherit;font-size:clamp(3.5rem,11vw,11rem);font-weight:500;line-height:.95;letter-spacing:-.06em;overflow-wrap:break-word}
 .iqs .big{font-family:Manrope,sans-serif}.iqs i{font:700 1em/1 "JetBrains Mono",monospace;letter-spacing:-.08em}
 .face.wide .big{letter-spacing:-.045em;font-family:Archivo,sans-serif;font-weight:850;font-stretch:125%;font-size:clamp(2.75rem,9.4vw,9.5rem)}
-.sws .big{font-family:"Inter Tight",sans-serif;font-weight:800;padding-bottom:.1em}.sws em,.mean em{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;letter-spacing:-.03em}
-.acid{background:#86F23F;color:#141116}.sw .mean{font-size:20cqw;line-height:.88}.sw .mean em{font-size:1.12em}
+.sws .big{font-family:"Inter Tight",sans-serif;font-weight:800;padding-bottom:.1em}.sws em{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;letter-spacing:-.03em}
+
 .next{display:flex;flex-direction:column;justify-content:space-between;gap:clamp(48px,8vw,128px);margin:0 var(--edge) var(--edge);padding:20px 24px 28px;border-radius:6px;text-decoration:none;overflow:hidden}
 .next span{font-family:"Space Grotesk",sans-serif}
 .next b{overflow-wrap:break-word;font-size:clamp(3.25rem,14vw,14rem);line-height:.92;letter-spacing:-.06em;transition:transform .5s var(--ease)}
@@ -228,7 +228,7 @@ a.stage:hover .tab{text-decoration:underline}
   .skies .note{padding-inline:20px}
   .skies .strip>figure{width:74vw}
   .kitshots{grid-template-columns:minmax(0,1fr)}
-  .stage.web{padding-bottom:104px}
+  a.stage.web{padding-bottom:104px}
   .tones{height:auto;flex-direction:column}
   .tones li{flex:none;flex-direction:row;justify-content:space-between;align-items:flex-end;min-height:88px}
   .face{grid-template-columns:minmax(0,1fr)}
