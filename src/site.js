@@ -10,6 +10,28 @@ $$('[data-copy]').forEach((b) => b.addEventListener('click', async () => {
   setTimeout(() => { b.textContent = 'Copy email'; }, 2500);
 }));
 
+// Rows that scroll sideways: a tab stop only while there's something to scroll, and arrows for a mouse
+$$('.strip,.three').forEach((row) => {
+  const name = row.getAttribute('aria-label'), nudge = document.createElement('div');
+  nudge.className = 'nudge';
+  nudge.innerHTML = [['Back', 'M11 3 5 9l6 6'], ['More', 'M7 3l6 6-6 6']].map(([word, d]) => `<button type="button" aria-label="${word}: ${name}"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="${d}"/></svg></button>`).join('');
+  const [back, more] = nudge.children;
+  const update = () => {
+    const room = row.scrollWidth - row.clientWidth;
+    nudge.hidden = room < 2;
+    if (room < 2) row.removeAttribute('tabindex'); else row.tabIndex = 0;
+    back.setAttribute('aria-disabled', row.scrollLeft < 2);
+    more.setAttribute('aria-disabled', row.scrollLeft > room - 2);
+  };
+  const go = (way) => row.scrollBy({ left: way * row.clientWidth * .7, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+  back.addEventListener('click', () => go(-1));
+  more.addEventListener('click', () => go(1));
+  row.addEventListener('scroll', update, { passive: true });
+  new ResizeObserver(update).observe(row);
+  if (row.matches('.strip')) row.after(nudge);
+  update();
+});
+
 // In the one-page preview, every page is a view
 const views = $$('[data-view]');
 if (views.length) {
