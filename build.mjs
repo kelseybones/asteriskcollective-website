@@ -1,7 +1,7 @@
 // Builds the site into docs/. Run: node build.mjs
 // With --preview it writes one self-contained page into preview/, with every page in it as a view.
 import { readFileSync as read, writeFileSync as write, mkdirSync, cpSync, rmSync } from 'node:fs';
-import { plate, bar, rest } from './src/art.mjs';
+import { plate } from './src/art.mjs';
 
 const SITE = 'https://asteriskcollective.co.uk/';
 const EMAIL = 'hello@asteriskcollective.co.uk';
@@ -19,8 +19,7 @@ const out = preview ? 'preview' : 'docs';
 const part = (name) => read(`src/${name}.html`, 'utf8').trim();
 
 const fill = (html, root) => html
-  .replace(/\{\{poster:([\w-]+)\}\}/g, (_, n) => read(`src/posters/${n}.html`, 'utf8').trim())
-  .replaceAll('{{plate}}', plate()).replaceAll('{{bar}}', bar()).replaceAll('{{dots}}', rest())
+  .replaceAll('{{plate}}', plate())
   .replace(/\{\{at:(\w+)\}\}/g, (_, id) => preview ? `#${id}` : `${root}#${id}`)
   .replace(/\{\{svg:(\w+)\}\}/g, (_, n) => read(`src/svg/${n}.svg`, 'utf8').replace(/<metadata>[\s\S]*?<\/metadata>/, '').trim())
   .replace(/\{\{page:(\w+)\}\}/g, (_, n) => preview ? `#${n}` : n === 'home' ? (root || './') : `${root}${n}/`)

@@ -1,0 +1,35 @@
+/* How the posters are drawn. Everything inside is sized from the poster's own width */
+.p{position:relative;display:block;aspect-ratio:4/5;border-radius:6px;overflow:hidden;container-type:inline-size;isolation:isolate}
+.p b,.p .sub{position:absolute;left:5.5cqw;right:5.5cqw}
+.p b{overflow-wrap:break-word;top:6cqw;font-size:12.4cqw;line-height:1;letter-spacing:-.04em;text-wrap:balance}
+.p .foot{top:auto;bottom:6cqw}
+.p .sub{bottom:6cqw;font-size:max(14px,4.6cqw);line-height:1.25;max-width:58cqw}
+.p i,.p em{font-style:normal}
+.bb b{font-family:Manrope,sans-serif;letter-spacing:-.05em}
+.bb .mono{font-family:"JetBrains Mono",monospace;font-weight:700;letter-spacing:-.09em}
+.barbell svg{position:absolute;left:0;top:7cqw;width:72cqw}
+.bb .iq{font-size:17cqw}
+.drop{position:absolute;left:16cqw;top:34cqw;width:68cqw}
+.chalk .mono{font-size:33cqw;left:4cqw}
+.chalk small{font-size:.38em;margin-left:.35em;letter-spacing:-.04em}
+.dots svg{position:absolute;left:5.5cqw;top:6cqw;width:89cqw}
+.black .mono.foot{font-size:27cqw;bottom:4cqw}
+.sunny{position:absolute;left:3cqw;right:3cqw;top:26cqw;height:55cqw;overflow:hidden;border-radius:47cqw 47cqw 0 0;background:#F04A3B;color:#0B0F14;border-bottom:0}
+.hs .sunny b{top:25cqw;left:9cqw;right:9cqw;text-align:center;font-size:8.6cqw}
+.p .sea{position:absolute;inset:81cqw 0 0;border-top:max(1px,.6cqw) solid #F4EEDD;display:grid;justify-items:center;align-content:start;gap:4.4cqw;padding-top:5.4cqw}
+.sea i{height:2.8cqw;border-radius:9cqw;background:#F04A3B;width:84cqw}.sea i+i{width:58cqw}.sea i+i+i{width:32cqw}
+.hs .logo-hs{font-size:13.4cqw;top:7cqw}
+.hs.cream .sub{top:24cqw;bottom:auto}
+.shot{position:absolute;left:14cqw;top:43cqw;width:72cqw}
+.days{position:absolute;inset:6cqw 5.5cqw auto;height:62cqw;display:flex;gap:2.4cqw}
+.days i{flex:1;background:#0B0F14;border-radius:5cqw}
+.days .off{background:none;border:max(2px,.7cqw) dashed #0B0F14}
+.p .up{inset:0 9cqw 0 auto;writing-mode:vertical-rl;transform:rotate(180deg);font-size:38cqw;line-height:.9;text-align:left;padding-top:7cqw;width:max-content}
+.p .blur{z-index:-1}
+.lilac .sub{max-width:28cqw}
+.glow{position:absolute;inset:0;background:radial-gradient(circle at 50% 66%,#3FC9B8 0,transparent 44%),radial-gradient(circle at 50% 40%,#8e2f83 0,transparent 66%)}
+.sw .say{left:5.5cqw;right:auto;top:27cqw;padding:5cqw 6cqw 7cqw;border-radius:11cqw 11cqw 11cqw 1.5cqw;background:#C7B5F7;color:#141116;font-size:17cqw;line-height:1}
+.sw .you,.sw em{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;letter-spacing:-.03em}
+.sw .you{left:auto;right:5.5cqw;top:64cqw;padding:3cqw 7cqw 6cqw;border-radius:11cqw 11cqw 1.5cqw 11cqw;background:#F233C6;font-size:22cqw}
+.grape .foot{font-size:21cqw;line-height:.86}
+.pink svg{position:absolute;inset:0;margin:auto;width:76cqw}
